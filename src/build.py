@@ -1,5 +1,5 @@
 # Build the GitHub Pages site: index.html (EN, copied from src/index.en.html) and vi.html (VI).
-# VI text = the approved portfolio translation table (Ho-so-xin-viec/source/portfolio-vi-strings.py)
+# VI text = the approved portfolio translation table (../source/portfolio-vi-strings.py, next to this site)
 # plus the few web-only strings in WEB below. Text nodes not found in either table stay as-is.
 # Usage: python3 -I src/build.py
 import html, re, pathlib, runpy
